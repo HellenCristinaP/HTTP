@@ -3,7 +3,7 @@ export function listarClientes() {
 
   clientesUl.innerHTML = "";
 
-  fetch("https://698771618bacd1d773ed5c41.mockapi.io/clientes/Clients")
+  fetch(`https://698771618bacd1d773ed5c41.mockapi.io/clientes/Clients`)
     .then((response) => response.json())
     .then((clientes) => {
       clientes.forEach((cliente) => {

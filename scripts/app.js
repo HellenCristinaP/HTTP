@@ -3,7 +3,7 @@ import { excluirCliente, cadastrarClientes, listarClientes } from "./utils.js";
 const form = document.querySelector(".form-cadastro");
 
 document.addEventListener("DOMContentLoaded", () => {
-  listarClientes();''
+  listarClientes();
 });
 
 form.addEventListener("submit", function (event) {
@@ -12,8 +12,8 @@ form.addEventListener("submit", function (event) {
   const nome = document.getElementById("name").value;
   const email = document.getElementById("email").value;
   
-  if (!nome.trim() || !email.trim() && !email.includes("@")) {
-    alert("Por favor, preencha todos os campos!");
+  if (!nome.trim() || !email.trim() || !email.includes("@")) {
+    alert("Por favor, preencha todos os campos corretamente!");
     return;
   }
 
